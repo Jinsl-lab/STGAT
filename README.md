@@ -1,4 +1,4 @@
-    # STGAT: Spatial domain identification of consecutive slices based on canonical correlation analysis
+# STGAT: Spatial domain identification of consecutive slices based on canonical correlation analysis
 ### **The data which are testd in DMGCN will be shared through URL as follows:**  
   
 **(1) Human dorsolateral pre-frontal cortex (DLPFC):**  
